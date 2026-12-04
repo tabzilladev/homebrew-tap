@@ -1,6 +1,6 @@
 cask "tabzilla" do
-  version "0.2.4"
-  sha256 "1040390bfcb3f5432742094a936f28e157ba4828f4b87762886bd2808c6cb00a"
+  version "0.2.5"
+  sha256 "ba898a7eff571160d7c5124243685849aacd04dbebe23477d4d4f9e6c87f29b3"
 
   url "https://github.com/tabzilladev/tabzilla/releases/download/v#{version}/Tabzilla-#{version}-macos.zip"
   name "Tabzilla"
